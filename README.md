@@ -1,9 +1,5 @@
 <div align="center">
 
-<img src="assets/banner.jpeg" alt="X Pilar v0.01 Banner" width="100%" />
-
-<br /><br />
-
 <img src="assets/logo.jpeg" alt="X Pilar Logo" width="72" />
 
 # X Pilar v0.01
@@ -30,6 +26,12 @@
 | **Display & Input** | `80x25` VGA text mode (`0xB8000`) + PS/2 keyboard | `80x25` non-blinking VGA console + responsive PS/2 input |
 | **Storage & Profiles** | In-memory `PilarFS` (`32` slots, `64 KB` max/file) | `PilarFS` + `net_profiles.cfg` with FNV-1a checksum checks |
 | **Wireless & BT** | HAL mode (`wifi` / `bt` toggle & `net` workspace) | HAL mode + PCI wireless (`0x02`) / BT (`0x0D:0x11`) hardware |
+
+<br />
+
+<div align="center">
+  <img src="assets/banner.jpeg" alt="X Pilar v0.01 Banner" width="100%" />
+</div>
 
 ---
 
@@ -89,9 +91,4 @@ Launch from the `pilar>` prompt using `net` or `connect`:
 ### Verified Image
 
 - **ISO**: `xpilar.iso` (`536,576` bytes)
-- **SHA-256 (`xpilar.iso`)**: `0b661836afde4091f8bceefd0f31f15c92dbd743a0f4d7801e03acd319d0bd73`
-
-### Boot in QEMU (`8 MB` Ceiling)
-
-```sh
-qemu-system-i386 -cdrom xpilar.iso -m 8M
+- **SHA-256 (`xpilar.iso`)**: `0b661836afde4091f8bceefd0f31f15c92dbd743a0f4d7801e03acd319d0
