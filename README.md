@@ -8,7 +8,7 @@
 ![Arch](https://img.shields.io/badge/arch-x86%2032--bit%20protected-0b0f17?style=flat-square)
 ![Memory](https://img.shields.io/badge/ram%20ceiling-8%20MB-0b0f17?style=flat-square)
 ![Filesystem](https://img.shields.io/badge/fs-PilarFS%20FNV--1a-0b0f17?style=flat-square)
-![Org](https://img.shields.io/badge/org-origamlydev-0b0f17?style=flat-square)
+![Distribution](https://img.shields.io/badge/distribution-origamlydev%20release-0b0f17?style=flat-square)
 
 </div>
 
@@ -27,13 +27,13 @@
 
 ---
 
-## What's New in `v0.01`
+## What's Included in `v0.01`
 
-- **Device Identity**: Declared as **`X Origamly`** across HAL structures, boot/system output, and connection views.
-- **Wi-Fi & LAN Controls**: Radio toggle (`on`/`off`), PCI/HAL bus probing, network slot selection (`1`–`4`), PSK prompt for secured links, and active link management (`wifi` & `net`).
-- **Bluetooth & PIN Pairing**: Radio toggle (`on`/`off`), controller probing, PIN/passkey pairing (`bt pair <slot> <pin>` and `[P]`), and peer connect/disconnect (`[C]`).
-- **Profile Persistence (`net_profiles.cfg`)**: Save and restore wireless/Bluetooth state inside `PilarFS` with 32-bit FNV-1a checksum verification (`verify net_profiles.cfg`).
-- **Integrity & Diagnostics**: Image seal check (`0xAE8C316D` over `77,114` bytes), read-only slot locking (`lock`/`unlock`), 32-entry `audit` ring, and `0xSSFFFCCCC` `XP_STATUS` decoding.
+- **Device Identity**: Preconfigured around the **`X Origamly`** device profile across boot banners, system info, and connection views.
+- **Wi-Fi & LAN Controls**: Radio state switching (`on`/`off`), bus/HAL probing, network slot selection (`1`–`4`), PSK entry for secured networks, and active link management (`wifi` and `net`).
+- **Bluetooth & PIN Pairing**: Radio state switching (`on`/`off`), controller probing, PIN/passkey pairing (`bt pair <slot> <pin>` and `[P]`), and peer connect/disconnect (`[C]`).
+- **Profile Persistence (`net_profiles.cfg`)**: Save and reload wireless/Bluetooth state inside `PilarFS` with 32-bit FNV-1a integrity verification (`verify net_profiles.cfg`).
+- **Integrity & Diagnostics**: Embedded FNV-1a image seal verification (`0xAE8C316D` over `77,114` bytes), read-only file locks (`lock`/`unlock`), 32-entry `audit` ring, and `0xSSFFFCCCC` `XP_STATUS` decoding.
 
 ---
 
@@ -51,7 +51,7 @@
 
 ## Connection Workspace (`net` / `connect`)
 
-Launch from the `pilar>` shell using `net` or `connect`:
+Launch from the `pilar>` prompt using `net` or `connect`:
 
 | Key | Action |
 | :--- | :--- |
@@ -67,7 +67,7 @@ Launch from the `pilar>` shell using `net` or `connect`:
 
 ---
 
-## Shell Commands
+## Available Commands
 
 | Subsystem | Commands |
 | :--- | :--- |
@@ -78,16 +78,14 @@ Launch from the `pilar>` shell using `net` or `connect`:
 
 ---
 
-## Build & Verification
+## Release Artifact & Usage
 
-### Release Artifact
+### Verified Image
 
 - **ISO**: `xpilar.iso` (`536,576` bytes)
 - **SHA-256 (`xpilar.iso`)**: `0b661836afde4091f8bceefd0f31f15c92dbd743a0f4d7801e03acd319d0bd73`
-- **Kernel Binary**: `xpilar.bin` (`81,540` bytes · SHA-256 `36e493a483c237fd40bbe675f463b802abba093a7e46ee1f0ef8b73aee94a31b`)
 
-### Build & Run in QEMU
+### Boot in QEMU (`8 MB` Ceiling)
 
 ```sh
-make iso
 qemu-system-i386 -cdrom xpilar.iso -m 8M
