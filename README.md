@@ -1,5 +1,11 @@
 <div align="center">
 
+<img src="assets/banner.jpeg" alt="X Pilar v0.01 Banner" width="100%" />
+
+<br /><br />
+
+<img src="assets/logo.jpeg" alt="X Pilar Logo" width="72" />
+
 # X Pilar v0.01
 
 **Wifi & Bluetooth Update** · Device: **`X Origamly`**
