@@ -12,6 +12,12 @@
 ![Filesystem](https://img.shields.io/badge/fs-PilarFS%20FNV--1a-0b0f17?style=flat-square)
 ![Distribution](https://img.shields.io/badge/distribution-origamlydev%20release-0b0f17?style=flat-square)
 
+<br />
+
+<a href="https://github.com/origamlydev/X-Pilar/releases/tag/v0.01">
+  <img src="https://img.shields.io/badge/Download-xpilar.iso%20(v0.01)-0b0f17?style=for-the-badge" alt="Download X Pilar v0.01" />
+</a>
+
 </div>
 
 ---
@@ -102,6 +108,7 @@ Open from `pilar>` using `net` or `connect`:
 
 - **ISO**: `xpilar.iso` (`536,576` bytes)
 - **SHA-256 (`xpilar.iso`)**: `0b661836afde4091f8bceefd0f31f15c92dbd743a0f4d7801e03acd319d0bd73`
+- **Release Page**: [X Pilar v0.01 Release](https://github.com/origamlydev/X-Pilar/releases/tag/v0.01)
 
 ### Verify Checksum & Boot
 
