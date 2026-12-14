@@ -2,7 +2,7 @@
 
 <img src="assets/logo.jpeg" alt="X Pilar Logo" width="72" />
 
-# X Pilar v0.01
+# X Pilar
 
 **Wifi & Bluetooth Update** · Device: **`X Origamly`**
 
